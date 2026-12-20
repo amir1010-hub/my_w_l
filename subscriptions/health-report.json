@@ -1,38 +1,32 @@
 {
-  "checked_at_utc": "2026-12-20T00:56:04+00:00",
+  "checked_at_utc": "2026-12-20T06:18:07+00:00",
   "source": "https://raw.githubusercontent.com/whoahaow/rjsxrd/main/githubmirror/bypass/bypass-all.txt",
   "probe": "TCP connect",
-  "upstream_links": 629,
+  "upstream_links": 811,
   "ok": 3,
-  "failed": 1,
+  "failed": 0,
   "unsupported": 0,
   "unsafe": 0,
-  "input": 4,
+  "input": 3,
   "published": 3,
   "entries": [
-    {
-      "name": "AetrisVPN White list ┃ ⚪ SNI: smallyak.com ┃ 🇷🇺 Россия t.me/rjsxrd",
-      "protocol": "vless",
-      "status": "ok",
-      "tcp_ms": 141.3
-    },
     {
       "name": "AetrisVPN White list ┃ ✅ SNI: www.amd.com ┃ 🇩🇪 Германия t.me/rjsxrd",
       "protocol": "vless",
       "status": "ok",
-      "tcp_ms": 141.2
-    },
-    {
-      "name": "AetrisVPN White list ┃ ✅ SNI: dl.google.com ┃ 🇳🇴 Норвегия t.me/rjsxrd",
-      "protocol": "vless",
-      "status": "failed",
-      "tcp_ms": null
+      "tcp_ms": 235.6
     },
     {
       "name": "AetrisVPN White list ┃ ✅ SNI: 5post-gate.x5.ru ┃ 🇺🇸 США t.me/rjsxrd",
       "protocol": "vless",
       "status": "ok",
-      "tcp_ms": 127.3
+      "tcp_ms": 176.4
+    },
+    {
+      "name": "AetrisVPN White list ┃ ✅ SNI: 5post-gate.x5.ru ┃ 🇳🇱 Нидерланды t.me/rjsxrd",
+      "protocol": "vless",
+      "status": "ok",
+      "tcp_ms": 176.8
     }
   ]
 }
