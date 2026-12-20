@@ -1,26 +1,86 @@
 {
-  "checked_at_utc": "2026-12-20T13:17:51+00:00",
+  "checked_at_utc": "2026-12-20T22:22:40+00:00",
   "source": "https://raw.githubusercontent.com/whoahaow/rjsxrd/main/githubmirror/bypass/bypass-all.txt",
   "probe": "TCP connect",
-  "upstream_links": 741,
-  "ok": 2,
-  "failed": 0,
+  "upstream_links": 647,
+  "ok": 10,
+  "failed": 2,
   "unsupported": 0,
   "unsafe": 0,
-  "input": 2,
-  "published": 2,
+  "input": 12,
+  "published": 10,
   "entries": [
     {
-      "name": "AetrisVPN White list ┃ ✅ SNI: 5post-gate.x5.ru ┃ 🇺🇸 США t.me/rjsxrd",
+      "name": "AetrisVPN White list ┃ ✅ SNI: dl.google.com ┃ 🇳🇴 Норвегия t.me/rjsxrd",
       "protocol": "vless",
-      "status": "ok",
-      "tcp_ms": 123.8
+      "status": "failed",
+      "tcp_ms": null
     },
     {
-      "name": "AetrisVPN White list ┃ ✅ SNI: 5post-gate.x5.ru ┃ 🇳🇱 Нидерланды t.me/rjsxrd",
+      "name": "AetrisVPN White list ┃ ✅ SNI: lm.appstop.link ┃ 🇳🇱 Нидерланды t.me/rjsxrd",
       "protocol": "vless",
       "status": "ok",
-      "tcp_ms": 136.0
+      "tcp_ms": 125.1
+    },
+    {
+      "name": "AetrisVPN White list ┃ ✅ SNI: jitsi3.cdnvk.website ┃ 🇷🇺 Россия t.me/rjsxrd",
+      "protocol": "vless",
+      "status": "ok",
+      "tcp_ms": 167.8
+    },
+    {
+      "name": "AetrisVPN White list ┃ ✅ SNI: jitsi3.cdnvk.website ┃ 🇬🇧 Великобритания t.me/rjsxrd",
+      "protocol": "vless",
+      "status": "ok",
+      "tcp_ms": 157.6
+    },
+    {
+      "name": "AetrisVPN White list ┃ ✅ SNI: dl.google.com ┃ 🇳🇴 Норвегия t.me/rjsxrd",
+      "protocol": "vless",
+      "status": "failed",
+      "tcp_ms": null
+    },
+    {
+      "name": "AetrisVPN White list ┃ ✅ SNI: jitsi3.cdnvk.website ┃ 🇷🇺 Россия t.me/rjsxrd",
+      "protocol": "vless",
+      "status": "ok",
+      "tcp_ms": 156.4
+    },
+    {
+      "name": "AetrisVPN White list ┃ ✅ SNI: jitsi3.cdnvk.website ┃ 🇬🇧 Великобритания t.me/rjsxrd",
+      "protocol": "vless",
+      "status": "ok",
+      "tcp_ms": 150.0
+    },
+    {
+      "name": "AetrisVPN White list ┃ ✅ SNI: d3c3bdt.de38.lindqvist.icu ┃ 🇪🇪 Эстония t.me/rjsxrd",
+      "protocol": "vless",
+      "status": "ok",
+      "tcp_ms": 166.6
+    },
+    {
+      "name": "AetrisVPN White list ┃ ✅ SNI: d3c3bdt.de38.lindqvist.icu ┃ 🇪🇪 Эстония t.me/rjsxrd",
+      "protocol": "vless",
+      "status": "ok",
+      "tcp_ms": 167.0
+    },
+    {
+      "name": "AetrisVPN White list ┃ ✅ SNI: lm.appstop.link ┃ 🇳🇱 Нидерланды t.me/rjsxrd",
+      "protocol": "vless",
+      "status": "ok",
+      "tcp_ms": 123.9
+    },
+    {
+      "name": "AetrisVPN White list ┃ ✅ SNI: lm.appstop.link ┃ 🇳🇱 Нидерланды t.me/rjsxrd",
+      "protocol": "vless",
+      "status": "ok",
+      "tcp_ms": 123.4
+    },
+    {
+      "name": "AetrisVPN White list ┃ ✅ SNI: ap.appstop.link ┃ 🇳🇱 Нидерланды t.me/rjsxrd",
+      "protocol": "vless",
+      "status": "ok",
+      "tcp_ms": 113.5
     }
   ]
 }
