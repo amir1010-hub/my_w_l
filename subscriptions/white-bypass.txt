@@ -1,7 +1,6 @@
 #profile-title: White / Bypass (filtered rjsxrd)
 #profile-update-interval: 1
 #announce: Auto-filtered rjsxrd; TCP reachability checked (not full proxy validation)
-vless://8182a5f5-f32c-47de-ac38-010e8681d7cb@94.141.162.76:4443?security=reality&encryption=none&pbk=uoFkJ8hQdQaFr2H2xyDhVwnQQrm5kEwcliY8J_IPiEE&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=api-maps.yandex.ru&sid=3f645109a2aeec5c#AetrisVPN White list ┃ ✅ SNI: api-maps.yandex.ru ┃ 🇺🇸 США%20t.me%2Frjsxrd
+vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@185.86.145.118:2053?alpn=http%2F1.1&encryption=none&host=smallyak.com&path=%2Fapi%2Fv2%2Fevents&security=tls&sni=smallyak.com&type=ws#AetrisVPN White list ┃ ⚪ SNI: smallyak.com ┃ 🇷🇺 Россия%20t.me%2Frjsxrd
+vless://7391251d-3794-4065-bdb1-45a731bcd38a@212.233.90.107:443?security=reality&sni=www.amd.com&fp=firefox&pbk=E117U_Otd3wOQ5Vzc6HuwfyT63PhLVchYdVgW0WgQS4&sid=fd1b&type=xhttp&path=%2F90008b2c3cc8&mode=auto#AetrisVPN White list ┃ ✅ SNI: www.amd.com ┃ 🇩🇪 Германия%20t.me%2Frjsxrd
 vless://31d645f1-1bda-455e-9d2d-28ab94ab2972@188.225.84.213:443?type=tcp&security=reality&flow=xtls-rprx-vision&sni=5post-gate.x5.ru&pbk=gXCfP13vkFzfDigimQF9xmZWKFDXuJCyAZaBYbhyvT0&sid=7ff3898f&fp=safari#AetrisVPN White list ┃ ✅ SNI: 5post-gate.x5.ru ┃ 🇺🇸 США%20t.me%2Frjsxrd
-vless://31d645f1-1bda-455e-9d2d-28ab94ab2972@188.225.84.213:443?encryption=none&flow=xtls-rprx-vision&fp=safari&pbk=gXCfP13vkFzfDigimQF9xmZWKFDXuJCyAZaBYbhyvT0&security=reality&sid=7ff3898f&sni=5post-gate.x5.ru&type=raw#AetrisVPN White list ┃ ✅ SNI: 5post-gate.x5.ru ┃ 🇳🇱 Нидерланды%20t.me%2Frjsxrd
-vless://8182a5f5-f32c-47de-ac38-010e8681d7cb@85.192.27.148:4443?security=reality&encryption=none&pbk=uoFkJ8hQdQaFr2H2xyDhVwnQQrm5kEwcliY8J_IPiEE&headerType=&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=api-maps.yandex.ru&sid=3f645109a2aeec5c#AetrisVPN White list ┃ ✅ SNI: api-maps.yandex.ru ┃ 🇩🇪 Германия%20t.me%2Frjsxrd
